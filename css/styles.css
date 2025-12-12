@@ -1,0 +1,168 @@
+#NavBar {
+    background-color: #F7EFE5;
+}
+
+h1 {
+    font-family: "Geom", sans-serif;
+    font-weight: bold;
+    font-size: 90px;
+    text-align: center;
+    color: #007E6E;
+}
+
+h2 {
+    color: #007E6E;
+    font-family: "Rufina", serif;
+    font-size: x-large;
+    font-weight: medium;
+}
+
+h3 {
+    color: #778873;
+    font-family: "Inter", sans-serif;
+    font-size: large;
+    font-weight: medium;
+}
+
+h4 {
+    color: #31694E;
+    font-family: "Inter", sans-serif;
+    font-weight: medium;
+}
+
+h5 {
+    color: #007E6E;
+    font-family: "Geom", sans-serif;
+    font-weight: medium;
+    font-size: 50px;
+}
+
+p {
+    color: #31694E;
+    font-family: "Inter", sans-serif;
+}
+
+.container-fluid {
+    padding: 2% 8%;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    padding: 0 0 4.5rem;
+}
+
+.navbar-brand {
+    font-family: "Geom", sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.navbar-item {
+    padding: 0 18px;
+    font-family: "Inter", sans-serif;
+    font-size: larger;
+    font-weight: bold;
+}
+
+.navbar-link {
+    font-family: "Inter", sans-serif;
+    font-size: 1.2rem;
+}
+
+
+
+
+/* INDEX */
+
+/* Background */
+
+#background {
+    padding: 7% 8%;
+    background-color: #F7EFE5;
+    position: relative;
+    z-index: 1;
+}
+
+/* Standout factors */
+#standouts {
+    padding: 7% 8%;
+    background-color: #F1F3E0;
+}
+
+.standout-box {
+    text-align: center;
+    padding: 5%;
+    padding-bottom: 5;
+}
+
+.icon {
+    color: #C2A68C;
+    margin-bottom: 1rem;
+}
+
+.icon:hover{
+    color: #FCB53B;
+}
+
+/* Technical Toolkit */
+#technical {
+    padding: 7% 8%;
+    background-color: #F1F3E0;
+}
+
+.technical-image{
+    width: 40%;
+    margin-bottom: 1rem;
+}
+
+.technical-box {
+    text-align: center;
+    padding: 5%;
+    padding-bottom: 0;
+}
+
+/* Resume */
+#resume {
+    padding: 5% 8%;
+    background-color: #F7EFE5;
+}
+
+/* PROJECT */
+#project {
+    padding: 5% 8%;
+    background-color: #F7EFE5;
+}
+#project-graphs {
+    text-align: center;
+    background-color: #F1F3E0;
+}
+.carousel-item {
+    padding: 7% 15%;
+}
+.project-image {
+    width: 80%;
+    margin: 10px;
+}
+
+/* Work Experience */
+#experience {
+    padding: 5% 8%;
+    background-color: #F7EFE5;
+}
+
+/* Footer */
+#footer {
+    padding: 7% 8%;
+    background-color: #F7EFE5;
+}
+
+a {
+    font-family: "Inter", sans-serif;
+    color: #007E6E;
+    font-weight: bold;
+}
+
+a:hover {
+    cursor:auto;
+}
